@@ -1,0 +1,4 @@
+Moon 3D model (embedded in assets/moon-data.js): "Moon" by JanesBT, https://sketchfab.com/3d-models/moon-fc1e78cfc65549c6a49e88ba599b7901, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Unmodified.
+Three.js r128: MIT license, see three-LICENSE.txt.
+Fonts: Instrument Serif and Hanken Grotesk via @fontsource, SIL Open Font License.
+Space background (assets/space/milky-way.webp): derived from NASA's Tycho Star Map, from github.com/nasa/NASA-3D-Resources. NASA states these assets are free and without copyright. Brightness adjusted. Credit: NASA.
