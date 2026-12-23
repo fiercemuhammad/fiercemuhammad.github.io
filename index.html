@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Muhammad Bin Haseeb | Portfolio</title>
+  <meta name="description" content="Muhammad Bin Haseeb, a Grade 11 student from Pakistan interested in cybersecurity, web development and technology." />
+  <meta name="theme-color" content="#080B12" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muhammad Bin Haseeb | Portfolio" />
+  <meta property="og:description" content="Grade 11 student from Pakistan building skills in cybersecurity and web development." />
+  <link rel="stylesheet" href="./index.css" />
+  <script src="./assets/three.min.js" defer></script>
+  <script src="./assets/GLTFLoader.js" defer></script>
+  <script src="./assets/moon-data.js" defer></script>
+  <script src="./index.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="space" aria-hidden="true"></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="moon" aria-hidden="true"></canvas>
+
+  <header class="bar">
+    <a class="mark" href="#top">Muhammad Bin Haseeb</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero">
+      <div class="hero-text">
+        <p class="roles">Cybersecurity learner, web developer, tech explorer, digital builder, digital creator</p>
+        <h1>Muhammad<br />Bin Haseeb</h1>
+        <p class="lede">Grade 11 student from Pakistan. Passionate about cybersecurity, ethical hacking fundamentals, and building digital systems that matter.</p>
+        <p class="actions"><a class="btn" href="#projects">See projects</a> <a class="btn ghost" href="#contact">Get in touch</a></p>
+        <dl class="facts"><div><dt>Education</dt><dd>Grade 11</dd></div><div><dt>Based in</dt><dd>Pakistan</dd></div><div><dt>Interests</dt><dd>Cybersecurity, web development</dd></div></dl>
+      </div>
+    </section>
+
+    <section id="about" class="sec about">
+      <div class="col">
+        <p class="kicker">Who I am</p>
+        <h2>About</h2>
+        <p class="statement">Muhammad Bin Haseeb is a Grade 11 student from Pakistan with a strong interest in technology, cybersecurity, and how digital systems work behind the scenes.</p>
+        <div class="pairs">
+          <div><h3>Learning focus</h3><p>Exploring how websites, apps, and online systems function, especially from a security perspective.</p></div>
+          <div><h3>Future direction</h3><p>Growing into a strong cybersecurity and tech professional, one skill at a time.</p></div>
+          <div><h3>How I build</h3>
+            <ul class="plain"><li>Experimenting with new tools</li><li>Learning by practice</li><li>Improving step by step</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="sec skills alt">
+      <div class="col">
+        <p class="kicker">What I work with</p>
+        <h2>Skills</h2>
+        <dl class="skill-list">
+          <div><dt>Cybersecurity</dt><dd class="lvl">Intermediate</dd><dd>Understanding system security, vulnerability discovery, and ethical protection methods.</dd></div>
+          <div><dt>Web development</dt><dd class="lvl">Intermediate</dd><dd>Building structured frontends with clean HTML, CSS, and JavaScript.</dd></div>
+          <div><dt>Ethical testing</dt><dd class="lvl">Learning</dd><dd>Practicing beginner-level security concepts in safe, controlled lab environments.</dd></div>
+          <div><dt>Graphic design</dt><dd class="lvl">Beginner+</dd><dd>Creating logos, banners, and layouts that communicate visually.</dd></div>
+          <div><dt>Digital marketing</dt><dd class="lvl">Developing</dd><dd>Planning digital content and developing a clear, consistent online presence.</dd></div>
+          <div><dt>Tech exploration</dt><dd class="lvl">Active</dd><dd>Exploring digital tools and real-world systems to understand how technology operates.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects" class="sec projects">
+      <div class="col">
+        <p class="kicker">What I am building</p>
+        <h2>Selected projects</h2>
+        <article class="row">
+          <div class="row-head"><p class="cat">Security</p><h3>Security Learning Labs</h3></div>
+          <div class="row-body">
+            <p>Practical learning through beginner-level ethical testing and security fundamentals. Exploring CTF challenges and TryHackMe rooms.</p>
+            <p class="meta"><span>In progress</span><a href="https://tryhackme.com/p/fiercemuhammad" target="_blank" rel="noopener noreferrer">TryHackMe profile<span class="sr"> (opens in a new tab)</span></a></p>
+          </div>
+        </article>
+        <article class="row">
+          <div class="row-head"><p class="cat">Web development</p><h3>Web Practice Builds</h3></div>
+          <div class="row-body">
+            <p>Frontend experiments to strengthen structure, design consistency, and clean UI implementation across different project types.</p>
+            <p class="meta"><span>Ongoing</span><a href="https://github.com/fierce-muhammad" target="_blank" rel="noopener noreferrer">GitHub profile<span class="sr"> (opens in a new tab)</span></a></p>
+          </div>
+        </article>
+        <article class="row">
+          <div class="row-head"><p class="cat">Design</p><h3>Visual Content Concepts</h3></div>
+          <div class="row-body">
+            <p>Practice projects in layout and design for digital content, with a focus on clear visual communication.</p>
+            <p class="meta"><span>Active</span><a href="https://www.facebook.com/muhammad.bin.haseeb.2025/" target="_blank" rel="noopener noreferrer">Facebook page<span class="sr"> (opens in a new tab)</span></a></p>
+          </div>
+        </article>
+        <figure class="map">
+          <figcaption>How the projects connect to the skills</figcaption>
+          <div class="tree"><ul><li><span class="node root">Muhammad Bin Haseeb</span><ul>
+            <li><span class="node">Security Learning Labs</span><ul class="leaves"><li>Cybersecurity</li><li>Ethical testing</li></ul></li>
+            <li><span class="node">Web Practice Builds</span><ul class="leaves"><li>Web development</li></ul></li>
+            <li><span class="node">Visual Content Concepts</span><ul class="leaves"><li>Graphic design</li></ul></li>
+          </ul></li></ul></div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="community" class="sec community alt">
+      <div class="col">
+        <p class="kicker">Community initiative</p>
+        <h2>Wing Projector Connect Community Project</h2>
+        <p class="statement">Muhammad Bin Haseeb started this initiative to help fellow students reach academic resources that were otherwise hidden behind paywalls.</p>
+        <dl class="stats">
+          <div><dt>Shared academic resources</dt><dd>~5 GB</dd></div>
+          <div><dt>Fellow students reached</dt><dd>500+</dd></div>
+        </dl>
+        <div class="story">
+          <div><h3>Why it matters</h3><p>Good preparation material should not depend on who can afford to pay for it. The project exists to make study resources accessible to the students who need them.</p></div>
+          <div><h3>The contribution</h3><p>Muhammad Bin Haseeb shared approximately 5 GB of notes and academic resources with more than 500 fellow students, so they could prepare without paying for material that was otherwise out of reach.</p></div>
+          <div><h3>The collaboration</h3><p>The initiative was started together with Muhammad Awais, who is its co-initiator and partner.</p></div>
+          <div><h3>The response</h3><p>The student community responded very positively. Students were grateful for the access and began relying on the resources for their academic preparation.</p></div>
+        </div>
+        <figure class="map">
+          <figcaption>Who is behind the project</figcaption>
+          <div class="tree"><ul><li><span class="node root">Wing Projector Connect<small>Community Project</small></span><ul>
+            <li><span class="node">Muhammad Bin Haseeb<small>Initiative founder</small></span></li>
+            <li><span class="node">Muhammad Awais<small>Co-initiator and partner</small></span></li>
+            <li><span class="node">Student community<small>500+ students reached</small></span></li>
+          </ul></li></ul></div>
+        </figure>
+        <h3 class="shots-title">From the community</h3>
+        <p class="shots-note">Screenshots of the shared groups and of messages from fellow students. Names and phone numbers are not shown.</p>
+        <div class="shots">
+          <figure class="shot"><a href="./assets/community/shot-1.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/community/shot-1.webp" width="1000" height="684" loading="lazy" decoding="async" alt="Screenshot: Maths MCQ worksheets shared in the Class XI group." /><span class="sr"> (opens full size in a new tab)</span></a><figcaption>Resource sharing in a Class XI group of 133 members: MCQ worksheets forwarded as PDF files.</figcaption></figure>
+          <figure class="shot"><a href="./assets/community/shot-2.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/community/shot-2.webp" width="1000" height="684" loading="lazy" decoding="async" alt="Screenshot: Python practice files shared in a second group." /><span class="sr"> (opens full size in a new tab)</span></a><figcaption>A second group of 134 members where Python practice files were shared.</figcaption></figure>
+          <figure class="shot"><a href="./assets/community/shot-3.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/community/shot-3.webp" width="1000" height="250" loading="lazy" decoding="async" alt="Screenshot: A student asks for Surah al-Baqarah notes." /><span class="sr"> (opens full size in a new tab)</span></a><figcaption>A fellow student asks for Surah al-Baqarah notes.</figcaption></figure>
+          <figure class="shot"><a href="./assets/community/shot-4.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/community/shot-4.webp" width="1000" height="424" loading="lazy" decoding="async" alt="Screenshot: A student asks for Islamiyat notes and thanks Muhammad once they are sent." /><span class="sr"> (opens full size in a new tab)</span></a><figcaption>A student asks for Islamiyat notes, is told they were sent in the group, and replies "Thanks bro".</figcaption></figure>
+          <figure class="shot"><a href="./assets/community/shot-5.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/community/shot-5.webp" width="1000" height="577" loading="lazy" decoding="async" alt="Screenshot: A student asks for Physics and Biology notes and receives chapter PDFs." /><span class="sr"> (opens full size in a new tab)</span></a><figcaption>A student asks for Physics and Biology notes, and chapter PDFs of 12 to 29 MB are sent.</figcaption></figure>
+          <figure class="shot"><a href="./assets/community/shot-6.webp" target="_blank" rel="noopener noreferrer"><img src="./assets/community/shot-6.webp" width="1000" height="402" loading="lazy" decoding="async" alt="Screenshot: A student asks about chemistry topics and is told they will follow the pinned schedule." /><span class="sr"> (opens full size in a new tab)</span></a><figcaption>A student asks about chemistry formative topics and is told they will be sent in the group on the pinned schedule.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="sec contact">
+      <div class="col">
+        <p class="kicker">Where to find me</p>
+        <h2>Contact</h2>
+        <p class="who">Muhammad Bin Haseeb &middot; <span>@fierce_muhammad</span></p>
+        <div class="panel">
+        <a class="mail" href="mailto:muhammadbinhaseeb755@gmail.com">muhammadbinhaseeb755@gmail.com</a>
+          <p class="phone"><a href="tel:+923358010732">+92 335 8010732</a></p>
+          <ul class="plain social">
+            <li><a href="https://www.instagram.com/fierce_muhammad/" target="_blank" rel="noopener noreferrer">Instagram: @fierce_muhammad<span class="sr"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.facebook.com/muhammad.bin.haseeb.2025/" target="_blank" rel="noopener noreferrer">Facebook<span class="sr"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.youtube.com/@MuhammadBinHaseeb755" target="_blank" rel="noopener noreferrer">YouTube<span class="sr"> (opens in a new tab)</span></a></li>
+            <li><a href="https://github.com/fierce-muhammad" target="_blank" rel="noopener noreferrer">GitHub: fierce_muhammad<span class="sr"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.linkedin.com/in/muhammadbinhaseeb/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr"> (opens in a new tab)</span></a></li>
+            <li><a href="https://tryhackme.com/p/fiercemuhammad" target="_blank" rel="noopener noreferrer">TryHackMe<span class="sr"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>&copy; 2026 Muhammad Bin Haseeb</span>
+    <span class="credit">Moon model: <a href="https://sketchfab.com/3d-models/moon-fc1e78cfc65549c6a49e88ba599b7901" target="_blank" rel="noopener noreferrer">&ldquo;Moon&rdquo; by JanesBT<span class="sr"> (opens in a new tab)</span></a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0<span class="sr"> (opens in a new tab)</span></a></span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
