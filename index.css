@@ -178,3 +178,21 @@ figcaption { font: 1.5rem/1.2 var(--serif); color: var(--bone); margin-bottom: 1
 @media (max-width: 860px), (max-aspect-ratio: 9/10) { .projects .col::before, .community .col::before { left: 0; } .tree .leaves::before { margin: 0; } }
 .foot .credit { max-width: 34rem; }
 .foot .credit a { text-underline-offset: .3em; }
+
+/* Featured and recent projects */
+.feature { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; border-top: 1px solid var(--line); padding: clamp(2rem, 4vw, 3.25rem) 0; }
+.shot-frame { display: block; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; box-shadow: 0 30px 60px -34px rgba(0, 0, 0, .9); transition: border-color .2s; }
+.shot-frame img { display: block; width: 100%; height: auto; }
+.shot-frame:hover, .shot-frame:focus-visible { border-color: var(--earth); }
+.feature h3 { font-size: clamp(2.5rem, 5vw, 4rem); margin: 0 0 .5rem; }
+.tagline { font: italic 1.375rem/1.3 var(--serif); color: var(--earth); margin-bottom: 1rem; }
+.points { list-style: none; display: grid; gap: .4rem; margin-top: 1rem; font-size: .9375rem; color: var(--dust); }
+.points li::before { content: ""; display: inline-block; width: .75rem; height: 1px; background: var(--earth); margin-right: .75rem; vertical-align: middle; }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin-top: 1.25rem; }
+.tags li { font-size: .8125rem; color: var(--silver); border: 1px solid var(--line); border-radius: 99px; padding: .125rem .75rem; }
+.builds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); border-top: 1px solid var(--line); padding: clamp(2rem, 4vw, 3.25rem) 0; }
+.build h3 { font-size: clamp(1.75rem, 2.8vw, 2.25rem); margin: 0 0 .75rem; }
+.build .shot-frame { margin-bottom: 1.25rem; }
+.build .cat { margin-bottom: .5rem; }
+.sub-title { font-size: clamp(1.5rem, 2.4vw, 2rem); margin: clamp(2rem, 4vw, 3rem) 0 1rem; }
+@media (max-width: 860px) { .feature, .builds { grid-template-columns: 1fr; } }
